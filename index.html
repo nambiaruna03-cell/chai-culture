@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Royal Chai – Coming Soon</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    background:
+        linear-gradient(rgba(20,10,5,0.75), rgba(20,10,5,0.85)),
+        url("https://images.unsplash.com/photo-1544787219-7f47ccb76574");
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.hero {
+    background: rgba(255, 248, 236, 0.15);
+    backdrop-filter: blur(14px);
+    border: 1px solid rgba(255, 215, 150, 0.35);
+    padding: 70px;
+    max-width: 900px;
+    width: 92%;
+    text-align: center;
+    border-radius: 30px;
+    box-shadow: 0 30px 80px rgba(0,0,0,0.7);
+    animation: fadeIn 1.5s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ---------------- LOGO ---------------- */
+.logo {
+    font-family: 'Cinzel', serif;
+    font-size: 42px;
+    letter-spacing: 5px;
+    color: #e3c27a;
+
+.badge {
+    display: inline-block;
+    margin: 22px 0;
+    padding: 10px 26px;
+    border-radius: 50px;
+    background: linear-gradient(90deg, #cfa85b, #ffd88a);
+    color: #3b240f;
+    font-size: 14px;
+    letter-spacing: 2px;
+    animation: glow 2s infinite;
+}
+
+@keyframes glow {
+    0% { box-shadow: 0 0 0 0 rgba(255,216,138,0.8); }
+    70% { box-shadow: 0 0 0 20px rgba(255,216,138,0); }
+    100% { box-shadow: 0 0 0 0 rgba(255,216,138,0); }
+}
+
+
+h1 {
+    font-family: 'Cinzel', serif;
+    font-size: 52px;
+    margin: 25px 0 20px;
+    background: linear-gradient(90deg, #ffd88a, #ffffff, #ffd88a);
+    background-size: 200%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: goldSweep 5s linear infinite;
+}
+
+@keyframes goldSweep {
+    from { background-position: 0%; }
+    to { background-position: 200%; }
+}
+
+.description {
+    font-size: 17px;
+    line-height: 1.9;
+    max-width: 650px;
+    margin: auto;
+    color: #f6e9d5;
+}
+.email-box {
+    margin-top: 45px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.email-box input {
+    padding: 16px 22px;
+    width: 280px;
+    border-radius: 40px;
+    border: none;
+    font-size: 15px;
+}
+
+.email-box input:focus {
+    outline: none;
+    box-shadow: 0 0 15px rgba(255,216,138,0.6);
+}
+
+.email-box button {
+    padding: 16px 36px;
+    border-radius: 40px;
+    border: none;
+    background: linear-gradient(135deg, #cfa85b, #ffd88a);
+    color: #3b240f;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.email-box button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 10px 30px rgba(255,216,138,0.6);
+}
+.social {
+    margin-top: 50px;
+}
+
+.social a {
+    color: #ffd88a;
+    font-size: 22px;
+    margin: 0 14px;
+    transition: 0.3s;
+}
+
+.social a:hover {
+    transform: translateY(-6px) scale(1.2);
+    color: white;
+}
+
+footer {
+    margin-top: 35px;
+    font-size: 13px;
+    color: #e9d7b0;
+}
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+    <div class="logo">ROYAL CHAI</div>
+
+    <div class="badge">LAUNCHING SOON</div>
+
+    <h1>Brew the Royal Tradition</h1>
+
+    <p class="description">
+        A premium instant chai tea premix inspired by royal Indian households.
+        Crafted with heritage spices, elegance, and warmth —
+        every cup tells a royal story.
+    </p>
+
+    <div class="email-box">
+        <input type="email" placeholder="Enter your email for early access">
+        <button>Notify Me</button>
+    </div>
+
+    <div class="social">
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+    </div>
+
+    <footer>
+        © 2026 Royal Chai. Crafted with Tradition.
+    </footer>
+</div>
+
+</body>
+</html>
